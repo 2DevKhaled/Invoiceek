@@ -32,7 +32,7 @@ The main goal of this project is to practice handling **dynamic forms, state man
 ## 🚀 Getting Started
 
 ```bash
-git clone https://github.com/your-username/invoice-app
+git clone https://github.com/2DevKhaled/Invoiceek.git
 cd invoice-app
 npm install
 npm run dev
